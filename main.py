@@ -21,6 +21,13 @@ Scent: orange-bright espresso opening; vanilla-cocoa praline heart; warm toasted
 Room only — never on skin. No alcohol or oils. Keep from flame and children; discard next day."""
 
 
+# Why the staging reads luxury, not kitchen: 80C water is hot enough to
+# bloom vanilla seeds and cocoa but below a boil, so nothing scorches
+# bitter; cracked beans release slowly while grounds release at once,
+# giving the scent a heart that lasts; orange peel goes in last because
+# its oils are the most volatile and would flatten if steeped early.
+
+
 def check_gate(text):
     """Mirror the sealed gate: UTF-8 text of 1-800 chars, not only whitespace."""
     if not text.strip():
